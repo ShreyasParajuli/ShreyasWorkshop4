@@ -1,0 +1,32 @@
+[
+    {
+        "id": "693523df2aedb",
+        "name": "Dada",
+        "email": "dada@gmail.com",
+        "password": "$2y$10$hnenECu3YNzvjB1VugSU4.HLvfXdK9bNgCKXTmG8KFDKOa.UUdOxK"
+    },
+    {
+        "id": "6935245e30e6f",
+        "name": "Shreyas Parajuli",
+        "email": "shreyas.parajuli.56@gmail.com",
+        "password": "$2y$10$oAOgA3Ja4vDs5TrL8DN4buwSeaPMCkC1hdpriOHpxzvTpQDR5fROK"
+    },
+    {
+        "id": "6935248aa9685",
+        "name": "abcd efgh",
+        "email": "jonbanegadon@gmail.com",
+        "password": "$2y$10$c9rnb65RWy\/8kkcjSVr2Eu.xWZ66CinUAylOAHsq91LaI9wMtNHTG"
+    },
+    {
+        "id": "693e37078861c",
+        "name": "Shreyas Parajuli",
+        "email": "chillguy@gmail.com",
+        "password": "$2y$10$hpnZsempBs6VBjGV9KDRnO8yLRkTp7L22O0htDej74UwSZUwFmsBO"
+    },
+    {
+        "id": "693e3a931afab",
+        "name": "Shreyas Parajuli",
+        "email": "shreyasparajuli2@gmail.com",
+        "password": "$2y$10$Vj5X65JVACu75eKQU7\/S3.U.WqjrNvnBQNnYVQAwGokNzTngcKdwi"
+    }
+]
